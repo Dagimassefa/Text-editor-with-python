@@ -6,8 +6,6 @@ import tkinter
 from tkinter import colorchooser
 from turtle import color
 
-import utils.transport
-import utils.session
 window=Tk()
 
 
